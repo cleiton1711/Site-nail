@@ -1,264 +1,510 @@
 @charset "UTF-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+/* FONTES */
 
-@font-face{ font-family: 'lux';
-           src:url('../fontes/Luxoorea.otf') format('opentype'); 
-             }
-
-.logo{
-    width: 650px ;
-    max-width: 95%;
-    max-height: 30%;
-    margin: -60px 0px -60px 0px;
-}             
-
- .conteudo{
-    display: flex;
-    align-items: center;
-    background-color:var(--cor0);
-    border-radius: 20px;
-    color: var(--cor6);
-    margin: 0px 0px;
-
- }
-
- 
-
-
-.servico,
-.servico-02 {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-    padding: 20px;
-    color: var(--cor6);
-}
-
-.servico {
-    background-color: var(--cor1);
-}
-
-.servico-02 {
-    background-color: var(--cor0);
-    border-radius: 0px 30px 0px;
-}
-
-.servico > div,
-.servico-02 > div {
-    flex: 1;
-    min-width: 0;
-}
-
-.servicos {
-    margin: 10px 0;
-    background-color: var(--cor1);
-}
-
-.servicos > h2 {
-    font-family: var(--fonte-lux);
-    text-shadow: 3px 2px 6px rgba(0, 0, 0, 0.455);
-    color: var(--cor6);
+@font-face {
+    font-family: 'lux';
+    src: url('../fontes/Luxoorea.otf') format('opentype');
 }
 
 
+/* PALETA DE CORES */
 
-.pos-procedimento > h3 {
-    font-family: var(--fonte-lux); 
-    text-shadow: 3px 2px 6px rgba(0, 0, 0, 0.455);
+:root {
+    --cor0: #efbf94;
+    --cor1: #FFE8E0;
+    --cor2: #E88E6F;
+    --cor3: #B0734A;
+    --cor4: #825436;
+    --cor5: #82280A;
+    --cor6: #4F2416;
 
-    box-shadow: inset 1px 1px 0px rgba(0, 0, 0, 0.444);
-
-    color: var(--cor1); margin: 10px 0px 10px 0px;
-
-    background-image: linear-gradient(to right, var(--cor6 ), transparent);
-       text-indent: 8px;
-
-}
-
-.imagem-tabela {
-    display: block;
-    width: 180px;
-    height: 180px;
-    flex-shrink: 0;
-    object-fit: cover;
-    object-position: center;
-    border: 0.8px solid rgba(0, 0, 0, 0.555);
-    border-radius: 10px;
+    --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
+    --fonte-principal: 'Montserrat', Arial, sans-serif;
+    --fonte-lux: 'lux', cursive, sans-serif;
 }
 
 
- .titulo-tabela{
-    text-align: center;
-    font-family: var(--fonte-lux);
-    text-decoration: underline;
-    
- }
- 
- 
-       
- 
+/* CONFIGURAÇÃO GERAL */
 
-.cuidados{
-    text-align: left;
-    line-height: 40px;
-    margin: 15px 0px 0px 0px;
-   font-family: var(--fonte-principal);
-}
-
-
-
- 
-
-:root{
-    --cor0:#efbf94dd;
-    --cor1:#FFE8E0;
-    --cor2:#E88E6F;
-    --cor3:#B0734A;
-    --cor4:#825436;
-    --cor5:#82280A;
-    --cor6:#4F2416;
-    
-    --fonte-padrao: arial, verdana, helvetica, sans-serif;
-    --fonte-principal: 'Montserrat', cursive, sans-serif;
-    --fonte-lux: 'lux',cursive, sans-serif;
-}
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
-body{
-     background-image:linear-gradient(to right,
-    var(--cor1),var(--cor0),var(--cor1));
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: linear-gradient(
+        to right,
+        var(--cor1),
+        var(--cor0),
+        var(--cor1)
+    );
+
     font-family: var(--fonte-padrao);
-    line-height: 30px;
-    letter-spacing: 0.8px;
-    
+    line-height: 1.7;
+    letter-spacing: 0.4px;
+    color: var(--cor6);
 }
 
-header{
-    background-image: linear-gradient(to right , var(--cor1), var(--cor0), var(--cor1) );
-  
+
+/* CABEÇALHO */
+
+header {
+    background-image: linear-gradient(
+        to right,
+        var(--cor1),
+        var(--cor0),
+        var(--cor1)
+    );
+
     text-align: center;
-    padding: 30px 10px;   
-
-
+    padding: 20px 10px;
 }
 
-header>h1 {
-    margin: 20px 0px 20px 0px;
-
+.logo {
+    display: block;
+    width: 650px;
+    max-width: 95%;
+    margin: auto;
 }
 
+
+/* MENU */
 
 nav {
     display: flex;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 8px;
-    min-height: 50px;
-    height: auto;
-    padding: 8px 10px;
+    gap: 15px;
+
+    padding: 10px;
     background-color: var(--cor5);
-    box-sizing: border-box;
 }
 
-nav > a {
+nav a {
     color: var(--cor1);
     text-decoration: none;
-    padding: 5px 10px;
+    padding: 7px 15px;
     border-radius: 5px;
     font-weight: bold;
     transition: 0.3s;
-    text-align: center;
 }
 
-nav > a:hover {
+nav a:hover {
     background-color: var(--cor0);
     color: var(--cor5);
 }
 
 
-main{
-      background-color: var(--cor1);
-      min-width: 320px;
-      max-width: 1000px;
-      margin: auto;
-      padding: 20px;
-      border-radius: 20px;
-      box-shadow: 4px 3px 5px rgba(0, 0, 0, 0.389);
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    width: 100%;
+    margin: auto;
+    padding: 25px;
+
+    background-color: var(--cor1);
+    box-shadow: 4px 3px 10px rgba(0, 0, 0, 0.20);
 }
-main h2{
-    text-align: center;
-    color: var(--cor6);
-    padding: 20px 0px 20px 0px;
+
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+    min-height: 380px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 55px;
+    border-radius: 15px;
+
+    background-image: linear-gradient(
+        to right,
+        rgba(239, 191, 148, 0.98),
+        rgba(239, 191, 148, 0.88),
+        rgba(239, 191, 148, 0.15)
+    ), url('../imagens/fibra-vidro.jpeg');
+
+    background-position: center;
+    background-size: cover;
+}
+
+.apresentacao-texto {
+    max-width: 550px;
+}
+
+.subtitulo {
+    display: block;
     font-family: var(--fonte-lux);
+    font-size: 1.3em;
+}
+
+.apresentacao h1 {
+    font-family: var(--fonte-lux);
+    font-size: 2.8em;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.apresentacao h2 {
+    font-family: var(--fonte-lux);
+    font-size: 1.7em;
+    margin-bottom: 15px;
+}
+
+.apresentacao p {
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+
+/* CABEÇALHO DA SEÇÃO DE SERVIÇOS */
+
+.cabecalho-secao {
+    text-align: center;
+    padding: 45px 10px 35px;
+}
+
+.cabecalho-secao span {
+    font-family: var(--fonte-principal);
+    text-transform: uppercase;
+    font-size: 0.85em;
+    letter-spacing: 3px;
+}
+
+.cabecalho-secao h2 {
+    font-family: var(--fonte-lux);
+    font-size: 2.5em;
+    line-height: 1.3;
+}
+
+.cabecalho-secao p {
+    margin-top: 8px;
+}
+
+
+/* SERVIÇOS */
+
+.servico {
+    display: flex;
+    align-items: stretch;
+
+    min-height: 340px;
+    margin-bottom: 20px;
+
+    background-color: var(--cor0);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Alterna a posição da imagem */
+
+.servico.inverter {
+    flex-direction: row-reverse;
+}
+
+
+/* IMAGENS COM EFEITO PARALLAX */
+
+.servico-foto {
+    flex: 1 1 55%;
+    min-height: 340px;
+
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    /* Evita o recorte estranho do parallax */
+    background-attachment: scroll;
+}
+
+
+
+/* IMAGENS DOS SERVIÇOS */
+
+.foto-fibra {
+    background-image: url('../imagens/fibra-vidro.jpeg');
+   background-position: center 40%;
+    
+}
+
+.foto-molde {
+    background-image: url('../imagens/molde-f1.jpeg');
+    background-position: center 37%;
+}
+
+.foto-molde-fibra {
+    background-image: url('../imagens/moldef1-fibra.jpeg');
+    background-position: center 85%;
+}
+
+.foto-banho {
+    background-image: url('../imagens/banho-gel.jpeg');
+}
+
+.foto-esmalte {
+    background-image: url('../imagens/esmalt-gel.jpeg');
+}
+
+.foto-nailart {
+    background-image: url('../imagens/decorada.jpeg');
+    background-position: center 60%;
+}
+
+.foto-remocao {
+    background-image: url('../imagens/remocao.jpeg');
+}
+
+
+/* TEXTOS DOS SERVIÇOS */
+
+.servico-texto {
+    flex: 1 1 45%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 35px;
+}
+
+
+
+
+.servico-texto h3 {
+    font-family: var(--fonte-lux);
+    font-size: 1.8em;
+    line-height: 1.3;
+    margin-bottom: 15px;
+    color: var(--cor6);
+}
+
+.servico-texto p {
+    text-align: left;
+    font-size: 0.95em;
+}
+
+.observacao {
+    margin-top: 12px;
+    font-size: 0.85em;
+    font-style: italic;
+    color: var(--cor5);
+}
+
+
+/* PÓS-PROCEDIMENTO */
+
+.pos-procedimento {
+    margin-top: 45px;
+    padding: 40px;
+
+    background-color: var(--cor0);
+    border-radius: 15px;
+}
+
+.pos-texto {
+    max-width: 800px;
+    margin: auto;
+}
+
+.pos-procedimento h2 {
+    font-family: var(--fonte-lux);
+    font-size: 2.3em;
+    margin-bottom: 10px;
+}
+
+.pos-procedimento p {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.pos-procedimento ul {
+    list-style: none;
+}
+
+.pos-procedimento li {
+    position: relative;
+    padding: 8px 0 8px 30px;
+    border-bottom: 1px solid rgba(79, 36, 22, 0.15);
+}
+
+.pos-procedimento li::before {
+    content: "♥";
+    position: absolute;
+    left: 0;
+    color: var(--cor5);
+}
+
+
+/* RODAPÉ */
+
+footer {
+    margin-top: 10px;
+    padding: 15px;
+
+    text-align: center;
+    font-family: var(--fonte-lux);
+    font-weight: bold;
+
+    color: var(--cor1);
+    background-color: var(--cor5);
+}
+
+footer a {
+    color: var(--cor1);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--cor0);
     text-decoration: underline;
 }
-main p{
-    text-align: center;
+
+
+/* TABLETS */
+
+@media (max-width: 800px) {
+
+    main {
+        padding: 15px;
+    }
+
+    .apresentacao {
+        padding: 35px;
+        min-height: 350px;
+    }
+
+    .servico {
+        min-height: 290px;
+    }
+
+    .servico-foto {
+        min-height: 290px;
+    }
+
+    .servico-texto {
+        padding: 25px;
+    }
+
+    .servico-texto h3 {
+        font-size: 1.5em;
+    }
 }
 
 
-
-    
-
-
-
-footer{
-    margin: 10px 0px 0px 0px;
-    text-align: center;
-    font-family: var(--fonte-principal);
-    color: var(--cor6);
-    font-family: var(--fonte-lux);
-    text-decoration: none;
-    background-color: var(--cor0);
-    font-weight: bold;
-    border-radius: 4px;
-    box-shadow: 3px 4px 5px rgba(0, 0, 0, 0.588);
-}
-footer a{
-    color: var(--cor6);
-    font-family: var(--fonte-lux);
-    text-decoration: none;
-    background-color: var(--cor0);
-    font-weight: bold;
-
-}
-footer a:hover{
-    background-color: var(--cor5);
-    color: var(--cor0);
-    border-radius: 8px;
-    transition: 0.4s;
-}
+/* CELULARES */
 
 @media (max-width: 600px) {
-    .servico,
-    .servico-02 {
-        gap: 12px;
-        padding: 12px;
+
+    header {
+        padding: 15px 5px;
     }
 
-    .imagem-tabela {
-        width: 120px;
-        height: 120px;
+    .logo {
+        width: 95%;
     }
-}
 
-
-@media (max-width: 400px) {
     nav {
-        gap: 4px;
+        gap: 5px;
         padding: 8px 5px;
     }
 
-    nav > a {
-        padding: 5px 6px;
-        margin: 0;
-        font-size: 13px;
+    nav a {
+        padding: 6px 8px;
+        font-size: 0.8em;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    /* Apresentação */
+
+    .apresentacao {
+        min-height: auto;
+        padding: 30px 22px;
+
+        background-image: linear-gradient(
+            rgba(239, 191, 148, 0.92),
+            rgba(239, 191, 148, 0.92)
+        ), url('../imagens/fibra-vidro.jpeg');
+    }
+
+    .apresentacao h1 {
+        font-size: 2em;
+    }
+
+    .apresentacao h2 {
+        font-size: 1.4em;
+    }
+
+    .apresentacao p {
+        font-size: 0.9em;
+    }
+
+    /* Título dos serviços */
+
+    .cabecalho-secao {
+        padding: 35px 5px 25px;
+    }
+
+    .cabecalho-secao h2 {
+        font-size: 2em;
+    }
+
+    /* Serviços empilhados */
+
+    .servico,
+    .servico.inverter {
+        flex-direction: column;
+        margin-bottom: 18px;
+    }
+
+    .servico-foto {
+        flex: none;
+        width: 100%;
+        min-height: 250px;
+       
+
+        /* Desativa o parallax no celular */
+        background-attachment: scroll;
+    }
+
+    .servico-texto {
+        padding: 22px;
+    }
+
+    .servico-texto h3 {
+        font-size: 1.5em;
+        margin-bottom: 8px;
+    }
+
+    .servico-texto p {
+        font-size: 0.9em;
+        line-height: 1.7;
+    }
+
+    /* Pós-procedimento */
+
+    .pos-procedimento {
+        margin-top: 25px;
+        padding: 25px 20px;
+    }
+
+    .pos-procedimento h2 {
+        font-size: 1.9em;
+    }
+
+    .pos-procedimento li {
+        font-size: 0.9em;
     }
 }
-
-
