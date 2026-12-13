@@ -1,185 +1,104 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ateliê TH Nail Art — alongamento em gel, banho de gel, esmaltação e Nail Art com atendimento personalizado por Thalita Hernandes.">
-  <meta name="theme-color" content="#f8f5f1">
-  <title>Ateliê TH Nail Art | Thalita Hernandes</title>
-  <link rel="shortcut icon" href="imagens/favicon/favicon.ico" type="image/x-icon">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilo/style.css">
-  <script src="js/script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f1e6de">
+<meta name="description" content="Ateliê TH Nail Art — cuidado, beleza e alongamento de unhas em gel com Thalita Hernandes.">
+<title>Ateliê TH Nail Art | Thalita Hernandes</title>
+<link rel="icon" href="imagens/favicon/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo/style.css">
+<script src="js/script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<section class="abertura" id="abertura" aria-label="Abertura">
+ <div class="palco">
+  <canvas id="gl" aria-label="Frasco de esmalte TH que se abre conforme a rolagem" role="img"></canvas>
+  <img class="sem3d" id="sem3d" src="imagens/site/sobre.jpg" alt="Unhas feitas no Ateliê TH">
+  <div class="pergunta" id="pergunta"><p class="marca">Ateliê TH Nail Art</p><h1>Está pronta pra viver essa experiência?</h1></div>
+  <p class="dica" id="dica">Role para abrir</p>
+  <a class="pular" href="#essencia">Pular abertura</a>
+  <svg class="pincelada" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+   <path pathLength="1" stroke="#946e5e" stroke-width="36" d="M-30 10 L108 13 C134 17 132 37 104 38 L-4 40 C-34 43 -32 66 -2 66 L106 68 C134 71 132 93 102 93 L-30 95"/>
+   <path pathLength="1" stroke="#ffffff" stroke-opacity=".13" stroke-width="2.2" d="M-30 3 L108 6 C134 10 132 30 104 31 L-4 33 C-34 36 -32 59 -2 59 L106 61 C134 64 132 86 102 86 L-30 88"/>
+  </svg>
+ </div>
+</section>
 
-  <header class="header" id="topo">
-    <div class="header-inner container">
-      <a class="brand" href="#topo" aria-label="Ateliê TH Nail Art — início">
-        <img src="imagens/Logo-Thalita-Hernandes.png" alt="Thalita Hernandes — Ateliê TH Nail Art">
-      </a>
-      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
-        <span></span><span></span>
-      </button>
-      <nav class="nav" id="menu-principal" aria-label="Menu principal">
-        <a href="#sobre">O Ateliê</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#galeria">Galeria</a>
-        <a href="#cuidados">Cuidados</a>
-        <a class="nav-cta" href="https://dottovip.com.br/ateliethalitanailart/" target="_blank" rel="noopener noreferrer">Agendar horário <span>↗</span></a>
-      </nav>
-    </div>
-  </header>
+<main>
+<section class="essencia" id="essencia">
+ <img class="logo" src="imagens/site/logo.png" alt="Thalita Hernandes, Ateliê TH Nail Art">
+ <div><h2>Mais do que unhas bonitas, um momento só seu</h2>
+  <p>Sou Thalita Hernandes, manicure e extensionista. No Ateliê TH, cada atendimento é pensado com atenção às suas escolhas, ao formato das suas unhas e aos detalhes que fazem você se sentir única.</p>
+  <p>Quero que você encontre aqui um espaço para desacelerar, cuidar de si e sair com unhas que tenham a sua personalidade.</p>
+  <div class="anos"><b>14</b><span>anos de experiência<br>cuidando de unhas</span></div>
+  <span class="assina">Thalita Hernandes</span>
+  <a class="btn claro" href="https://dottovip.com.br/ateliethalitanailart/" target="_blank" rel="noopener">Agendar horário</a></div>
+ <img class="foto" src="imagens/site/sobre.jpg" alt="Alongamento rosado em formato amendoado feito por Thalita">
+</section>
 
-  <main id="conteudo">
-    <section class="hero">
-      <div class="hero-image" role="img" aria-label="Detalhe de unhas com acabamento profissional"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content container">
-        <p class="eyebrow hero-eyebrow"><span></span> BELEZA EM CADA DETALHE</p>
-        <h1>Unhas que expressam<br><em>a sua personalidade.</em></h1>
-        <p class="hero-copy">Técnica, delicadeza e cuidado em cada etapa. Descubra um atendimento pensado para valorizar seu estilo.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="https://dottovip.com.br/ateliethalitanailart/" target="_blank" rel="noopener noreferrer">Agende seu horário <span>↗</span></a>
-          <a class="button button-ghost" href="#servicos">Conheça os serviços</a>
-        </div>
-        <div class="hero-signature"><span>Thalita Hernandes</span><i>Manicure &amp; Extensionista</i></div>
-      </div>
-      <a class="scroll-cue" href="#sobre" aria-label="Role para conhecer o Ateliê">SCROLL <span>↓</span></a>
-    </section>
+<section class="servicos" id="servicos">
+ <div class="cabeca"><h2>Qual cuidado combina com você?</h2><a class="btn vazado" href="https://www.instagram.com/ateliethnailart/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg>Ver trabalhos no Instagram</a></div>
+ <div class="lista"><div id="itens"></div><div class="visor" id="visor" aria-hidden="true"></div></div>
+</section>
 
-    <section class="intro section" id="sobre">
-      <div class="container intro-grid">
-        <div class="section-kicker"><span>01</span><i></i> SOBRE O ATELIÊ</div>
-        <div class="intro-main">
-          <p class="overline">UM CUIDADO QUE VOCÊ SENTE</p>
-          <h2>Seu momento de cuidado.<br><em>Seu jeito de brilhar.</em></h2>
-          <div class="intro-text">
-            <p>Sou Thalita Hernandes, manicure e extensionista. No Ateliê TH Nail Art, cada atendimento é conduzido com atenção aos detalhes, respeito às características naturais das unhas e cuidado na escolha e execução de cada procedimento.</p>
-            <p>Meu propósito é oferecer uma experiência acolhedora e um resultado que combine com você — do formato ao acabamento final.</p>
-          </div>
-          <a class="inline-link" href="https://www.instagram.com/ateliethnailart/" target="_blank" rel="noopener noreferrer">Conheça meu trabalho no Instagram <span>↗</span></a>
-        </div>
-        <div class="intro-visual">
-          <img src="imagens/unha-sobre-mim_files/unha-sobre-mim.png" alt="Trabalho de unhas realizado no Ateliê TH Nail Art" loading="lazy">
-          <span class="visual-caption">ATENÇÃO A CADA DETALHE</span>
-        </div>
-      </div>
-    </section>
+<section class="cuidados" id="cuidados">
+ <div class="gotas"><h2>Para durar mais em casa</h2><p>Toque em uma dica. Arraste o frasco para girar.</p><canvas id="glc" role="img" aria-label="Frasco de óleo com conta-gotas em 3D"></canvas></div>
+ <div><ul class="dicas"><li><button type="button" aria-pressed="true">Use luvas ao manusear produtos químicos.</button></li><li><button type="button" aria-pressed="false">Não use as unhas como ferramenta para abrir objetos.</button></li><li><button type="button" aria-pressed="false">Tenha atenção ao abrir portas e gavetas.</button></li><li><button type="button" aria-pressed="false">Evite digitar com as pontas das unhas.</button></li><li><button type="button" aria-pressed="false">Higienize com cuidado, sem machucar a pele.</button></li></ul><a class="btn vazado" href="https://www.instagram.com/ateliethnailart/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg>Mais cuidados no Instagram</a></div>
+</section>
 
-    <section class="services section" id="servicos">
-      <div class="container">
-        <div class="section-kicker"><span>02</span><i></i> SERVIÇOS</div>
-        <div class="section-heading">
-          <div><p class="overline">ESCOLHA O SEU CUIDADO</p><h2>Técnica e beleza<br><em>em harmonia.</em></h2></div>
-          <p class="section-description">Procedimentos realizados de forma personalizada, considerando o estilo desejado e as condições das unhas.</p>
-        </div>
+<section class="alonga" id="agendar">
+ <div class="cena">
+  <div><h2>Como nasce um alongamento</h2>
+   <ol class="etapas" id="etapas">
+    <li class="on"><b>Unha natural</b><span>Preparação e cuidado antes de tudo.</span></li>
+    <li><b>Molde</b><span>Define o formato e o comprimento que você quer.</span></li>
+    <li><b>Gel</b><span>A estrutura é construída com leveza.</span></li>
+    <li><b>Acabamento</b><span>Cor e brilho para finalizar.</span></li>
+   </ol>
+   <a class="btn claro" href="https://dottovip.com.br/ateliethalitanailart/" target="_blank" rel="noopener">Agendar meu horário</a></div>
+  <svg viewBox="0 0 400 640" role="img" aria-label="Ilustração de uma unha sendo alongada com gel">
+   <defs>
+    <linearGradient id="pele" x1="0" x2="1"><stop offset="0" stop-color="#a96f5e"/><stop offset=".28" stop-color="#e3ae97"/><stop offset=".55" stop-color="#f2c6b0"/><stop offset="1" stop-color="#9f6354"/></linearGradient>
+    <linearGradient id="nat" x1="0" x2="1"><stop offset="0" stop-color="#c98a84"/><stop offset=".45" stop-color="#f6cfc8"/><stop offset="1" stop-color="#bd7c78"/></linearGradient>
+    <linearGradient id="cor" x1="0" x2="1"><stop offset="0" stop-color="#573a2f"/><stop offset=".35" stop-color="#bd927d"/><stop offset=".62" stop-color="#93695a"/><stop offset="1" stop-color="#483026"/></linearGradient>
+    <linearGradient id="vd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#553d33" stop-opacity="0"/><stop offset="1" stop-color="#553d33"/></linearGradient>
+    <clipPath id="recorte"><path id="clipn"/></clipPath>
+   </defs>
+   <path d="M112 640 C118 520 108 440 116 360 C122 280 140 232 200 230 C260 232 278 280 284 360 C292 440 282 520 290 640Z" fill="url(#pele)"/>
+   <g stroke="#9f6354" stroke-opacity=".35" fill="none" stroke-width="2"><path d="M140 505q60 -18 120 0M146 520q54 -13 108 0"/></g>
+   <path id="molde" fill="none" stroke="#d8bd93" stroke-width="2" stroke-dasharray="7 6"/>
+   <path id="unha" fill="url(#nat)"/>
+   <path id="gel" fill="url(#cor)"/>
+   <g clip-path="url(#recorte)"><path id="brilho" d="M168 30 C158 160 158 290 168 395" stroke="#fff" stroke-width="11" stroke-linecap="round" fill="none"/><path id="brilho2" d="M236 90 C242 180 242 290 236 370" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+   <path d="M150 400 Q200 432 250 400" fill="none" stroke="#a96f5e" stroke-opacity=".5" stroke-width="3"/>
+   <rect x="0" y="540" width="400" height="100" fill="url(#vd)"/>
+  </svg>
+ </div>
+</section>
 
-        <div class="service-grid">
-          <article class="service-card">
-            <div class="service-photo"><img src="imagens/fibra-vidro.jpeg" alt="Alongamento de unhas em fibra de vidro" loading="lazy"><span>01</span></div>
-            <div class="service-info"><h3>Alongamento em Fibra de Vidro</h3><p>Construção artesanal e personalizada, respeitando o formato e as características naturais das unhas, com estrutura leve e acabamento elegante.</p><a href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20alongamento%20em%20fibra%20de%20vidro." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp <span>↗</span></a></div>
-          </article>
-          <article class="service-card">
-            <div class="service-photo"><img src="imagens/molde-f1.jpeg" alt="Alongamento de unhas com molde F1" loading="lazy"><span>02</span></div>
-            <div class="service-info"><h3>Alongamento Molde F1</h3><p>Alongamento construído com gel no molde, unindo praticidade, leveza e um acabamento natural.</p><a href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20alongamento%20Molde%20F1." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp <span>↗</span></a></div>
-          </article>
-          <article class="service-card">
-            <div class="service-photo"><img src="imagens/moldef1-fibra.jpeg" alt="Alongamento com molde F1 e fibra" loading="lazy"><span>03</span></div>
-            <div class="service-info"><h3>Molde F1 com Fibra</h3><p>Combinação de gel e fibra no molde, buscando praticidade, resistência e naturalidade no resultado.</p><a href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20Molde%20F1%20com%20fibra." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp <span>↗</span></a></div>
-          </article>
-          <article class="service-card">
-            <div class="service-photo"><img src="imagens/banho-gel.jpeg" alt="Procedimento de banho de gel" loading="lazy"><span>04</span></div>
-            <div class="service-info"><h3>Banho de Gel</h3><p>Camada de proteção sobre as unhas naturais, proporcionando brilho e ajudando a preservar a estrutura. Não alonga as unhas.</p><a href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20banho%20de%20gel." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp <span>↗</span></a></div>
-          </article>
-          <article class="service-card">
-            <div class="service-photo"><img src="imagens/esmalt-gel.jpeg" alt="Esmaltação em gel" loading="lazy"><span>05</span></div>
-            <div class="service-info"><h3>Esmaltação em Gel</h3><p>Esmaltação de longa duração, com brilho intenso e unhas secas ao final do procedimento. A indicação é avaliada conforme as condições das unhas.</p><a href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20esmalta%C3%A7%C3%A3o%20em%20gel." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp <span>↗</span></a></div>
-          </article>
-          <article class="service-card">
-            <div class="service-photo"><img src="imagens/decorada.jpeg" alt="Nail Art com decoração detalhada" loading="lazy"><span>06</span></div>
-            <div class="service-info"><h3>Nail Art</h3><p>Detalhes criativos e designs personalizados para expressar seu estilo. Serviço cobrado à parte.</p><a href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20Nail%20Art." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp <span>↗</span></a></div>
-          </article>
-          <article class="service-card service-card-wide">
-            <div class="service-photo"><img src="imagens/remocao.jpeg" alt="Remoção especializada de alongamento" loading="lazy"><span>07</span></div>
-            <div class="service-info"><h3>Remoção Especializada</h3><p>A remoção profissional é feita de maneira controlada, evitando desgastes desnecessários e preservando ao máximo a estrutura da unha natural. Não puxe nem arranque o produto em casa.</p><a href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20remo%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp <span>↗</span></a></div>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="social">
+ <div><h2>Avaliações</h2><p>O que as clientes contam sobre o atendimento.</p><p class="falta">Aqui entram as avaliações reais do Google. Falta o link do perfil do Ateliê.</p></div>
+ <div><h2>Onde estamos</h2><p>Endereço, orientações e botão para abrir a rota.</p><p class="falta">Falta confirmar o endereço ou o link do Google Maps.</p></div>
+</section>
 
-    <section class="gallery section" id="galeria">
-      <div class="container">
-        <div class="section-kicker"><span>03</span><i></i> GALERIA</div>
-        <div class="section-heading gallery-heading">
-          <div><p class="overline">RESULTADOS QUE FALAM POR SI</p><h2>Um pouco do nosso<br><em>trabalho.</em></h2></div>
-          <a class="inline-link" href="https://www.instagram.com/ateliethnailart/" target="_blank" rel="noopener noreferrer">Ver mais no Instagram <span>↗</span></a>
-        </div>
-        <div class="gallery-grid">
-          <button class="gallery-item gallery-tall" type="button" data-full="imagens/fibra-vidro.jpeg" aria-label="Ampliar foto de alongamento em fibra"><img src="imagens/fibra-vidro.jpeg" alt="Alongamento em fibra de vidro" loading="lazy"><span>Fibra de vidro ↗</span></button>
-          <button class="gallery-item" type="button" data-full="imagens/molde-f1.jpeg" aria-label="Ampliar foto de molde F1"><img src="imagens/molde-f1.jpeg" alt="Alongamento molde F1" loading="lazy"><span>Molde F1 ↗</span></button>
-          <button class="gallery-item" type="button" data-full="imagens/decorada.jpeg" aria-label="Ampliar foto de Nail Art"><img src="imagens/decorada.jpeg" alt="Nail Art decorada" loading="lazy"><span>Nail Art ↗</span></button>
-          <button class="gallery-item" type="button" data-full="imagens/esmalt-gel.jpeg" aria-label="Ampliar foto de esmaltação em gel"><img src="imagens/esmalt-gel.jpeg" alt="Esmaltação em gel" loading="lazy"><span>Esmaltação em gel ↗</span></button>
-        </div>
-      </div>
-    </section>
-
-    <section class="care section" id="cuidados">
-      <div class="container care-grid">
-        <div class="care-image"><img src="imagens/banho-gel.jpeg" alt="Detalhe de unhas cuidadas" loading="lazy"><span>SEU CUIDADO CONTINUA EM CASA</span></div>
-        <div class="care-content">
-          <div class="section-kicker"><span>04</span><i></i> ORIENTAÇÕES</div>
-          <p class="overline">CUIDADOS PÓS-PROCEDIMENTO</p>
-          <h2>Pequenos cuidados,<br><em>mais durabilidade.</em></h2>
-          <p class="care-lead">Alguns hábitos ajudam a preservar a beleza do procedimento e a saúde das unhas.</p>
-          <ul class="care-list">
-            <li>Use luvas ao manusear produtos químicos.</li>
-            <li>Não utilize as unhas como ferramentas para abrir latas, caixas ou objetos.</li>
-            <li>Tenha atenção ao abrir portas e gavetas.</li>
-            <li>Evite usar as pontas das unhas para digitar ou teclar.</li>
-            <li>Higienize as unhas com uma escovinha, inclusive na parte inferior, sem machucar a pele.</li>
-          </ul>
-          <a class="inline-link" href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20os%20cuidados%20com%20as%20unhas." target="_blank" rel="noopener noreferrer">Ficou com alguma dúvida? <span>↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="booking">
-      <div class="booking-bg"></div>
-      <div class="container booking-content">
-        <p class="eyebrow">ATELIÊ TH NAIL ART</p>
-        <h2>Seu próximo cuidado<br><em>começa aqui.</em></h2>
-        <p>Escolha seu serviço e solicite seu horário. Para dúvidas, fale diretamente comigo pelo WhatsApp.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="https://dottovip.com.br/ateliethalitanailart/" target="_blank" rel="noopener noreferrer">Agendar pelo Dotto Vip <span>↗</span></a>
-          <a class="button button-outline-light" href="https://wa.me/5519989167616" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-main">
-      <div class="footer-brand">
-        <img src="imagens/Logo-Thalita-Hernandes.png" alt="Ateliê TH Nail Art" loading="lazy">
-        <p>Beleza, cuidado e atenção em cada detalhe.</p>
-      </div>
-      <div class="footer-links"><strong>Explore</strong><a href="#sobre">O Ateliê</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#cuidados">Cuidados</a></div>
-      <div class="footer-links"><strong>Contato</strong><a href="https://www.instagram.com/ateliethnailart/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://wa.me/5519989167616" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a href="https://dottovip.com.br/ateliethalitanailart/" target="_blank" rel="noopener noreferrer">Agendamento ↗</a></div>
-    </div>
-    <div class="footer-bottom"><div class="container"><span>© <span id="ano"></span> Ateliê TH Nail Art. Todos os direitos reservados.</span><span>Desenvolvido por <a href="https://github.com/cleiton1711" target="_blank" rel="noopener noreferrer">Cleiton Araújo</a></span></div></div>
-  </footer>
-
-  <a class="whatsapp-float" href="https://wa.me/5519989167616" target="_blank" rel="noopener noreferrer" aria-label="Fale com o Ateliê TH Nail Art pelo WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.2 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.5 4.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2.1-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"/></svg>
-  </a>
-
-  <dialog class="lightbox" aria-label="Visualização ampliada da imagem">
-    <button class="lightbox-close" type="button" aria-label="Fechar imagem">×</button>
-    <img src="" alt="">
-  </dialog>
+<section class="fim">
+ <h2>Permita-se esse momento</h2>
+ <p>Escolha seu próximo cuidado.</p>
+ <a class="btn claro" href="https://dottovip.com.br/ateliethalitanailart/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Agendar meu horário</a>
+ <div class="par"><button type="button" class="btn vazado" data-zap aria-expanded="false" aria-controls="menuzap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z"/><path d="M8.5 11h7M8.5 14h4"/></svg>Falar no WhatsApp</button><a class="btn vazado" href="https://www.instagram.com/ateliethnailart/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg>Seguir no Instagram</a></div>
+ <span>WhatsApp (19) 98916-7616</span>
+</section>
+</main>
+<footer><span>Ateliê TH Nail Art. Desenvolvido por GRIFO.</span><nav><a href="https://www.instagram.com/ateliethnailart/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5519989167616" target="_blank" rel="noopener">WhatsApp</a></nav></footer>
+<div class="atalhos" id="atalhos">
+ <div class="menuzap" id="menuzap" hidden><p>Sobre o que você quer falar?</p><a target="_blank" rel="noopener" data-m="Olá, gostaria de marcar um horário." href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20marcar%20um%20hor%C3%A1rio.">Quero marcar um horário</a><a target="_blank" rel="noopener" data-m="Olá, tenho uma dúvida sobre os serviços." href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20os%20servi%C3%A7os.">Dúvida sobre um serviço</a><a target="_blank" rel="noopener" data-m="Olá, gostaria de saber os valores." href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20os%20valores.">Valores</a><a target="_blank" rel="noopener" data-m="Olá, tenho uma dúvida sobre os cuidados com as unhas." href="https://wa.me/5519989167616?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20os%20cuidados%20com%20as%20unhas.">Cuidados com as unhas</a></div>
+ <a class="bola" href="https://www.instagram.com/ateliethnailart/" target="_blank" rel="noopener" aria-label="Instagram do Ateliê"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></a>
+ <button type="button" class="bola" data-zap aria-label="Falar no WhatsApp" aria-expanded="false" aria-controls="menuzap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z"/><path d="M8.5 11h7M8.5 14h4"/></svg></button>
+ <a class="bola ouro" href="https://dottovip.com.br/ateliethalitanailart/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Agendar</span></a>
+</div>
 </body>
 </html>
