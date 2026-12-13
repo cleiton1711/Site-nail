@@ -2,7 +2,7 @@ img{max-width:100%}
 [hidden]{display:none!important}
 /* layout: abertura fixa e centralizada; depois, blocos assimétricos alinhados à esquerda. Visual único (marfim, café e champanhe), de propósito. */
 :root{--petala:#f1e6de;--porcelana:#fbf7f2;--rose:#b99a72;--esmalte:#7d5749;--mocha:#946e5e;--cafe:#553d33;--vinho:#231713;--champanhe:#d9bf8f;--ouro:linear-gradient(105deg,#b8955c,#f3e2bb 38%,#cfae74 62%,#ead6a8);
---display:"Italiana",Georgia,serif;--texto:"Manrope","DM Sans",Arial,sans-serif;--lado:max(20px,env(safe-area-inset-left,0px),calc((100% - 1120px)/2));color-scheme:light}
+--display:"Playfair Display",Georgia,serif;--texto:"Manrope","DM Sans",Arial,sans-serif;--lado:max(20px,env(safe-area-inset-left,0px),calc((100% - 1120px)/2));color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--porcelana);color:var(--vinho);font:400 17px/1.65 var(--texto)}
 h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}

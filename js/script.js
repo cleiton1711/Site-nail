@@ -133,8 +133,8 @@ function monta(gl,titulo,sub){
  rotulo(gl,titulo,sub);return U}
 function rotulo(gl,titulo,sub){
  const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d');x.textAlign='center';x.fillStyle='#fff';
- x.font='400 190px "Italiana", Georgia, serif';x.strokeStyle='#fff';x.lineWidth=3;x.strokeText(titulo,256,255);x.fillText(titulo,256,255);
- x.fillRect(176,295,160,3);x.font='italic 400 50px "Italiana", Georgia, serif';x.fillText(sub,256,362);
+ x.font='400 190px "Playfair Display", Georgia, serif';x.strokeStyle='#fff';x.lineWidth=3;x.strokeText(titulo,256,255);x.fillText(titulo,256,255);
+ x.fillRect(176,295,160,3);x.font='italic 400 50px "Playfair Display", Georgia, serif';x.fillText(sub,256,362);
  const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);
  for(const k of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE);
@@ -216,4 +216,4 @@ const mostraAtalhos=()=>atalhos.classList.toggle('on',$('#essencia').getBounding
 addEventListener('scroll',mostraAtalhos,{passive:true});mostraAtalhos();
 
 function inicia(){U=monta(gl,'TH','nail art');UC=monta(glc,'TH','cuidado');if(!UC)cvc.hidden=true;else anima();if(!U){cv.style.display='none';$('#sem3d').style.display='block'}ultimo='';pede()}
-(document.fonts?Promise.race([document.fonts.load('190px "Italiana"','TH'),new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).then(inicia,inicia);
+(document.fonts?Promise.race([document.fonts.load('190px "Playfair Display"','TH'),new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).then(inicia,inicia);
